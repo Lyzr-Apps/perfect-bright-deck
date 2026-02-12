@@ -1,0 +1,46 @@
+{
+  "agent_name": "Trivia Host Agent",
+  "agent_id": "698dafae9bedf36d52f84670",
+  "description": "Generates trivia questions based on selected category and difficulty, validates user answers, provides explanations for correct/incorrect responses, tracks score and streak, delivers engaging host-style feedback",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "question": "string",
+      "options": {
+        "A": "string",
+        "B": "string",
+        "C": "string",
+        "D": "string"
+      },
+      "correctAnswer": "string",
+      "category": "string",
+      "difficulty": "string",
+      "explanation": "string",
+      "isCorrect": "boolean",
+      "score": "number",
+      "streak": "number",
+      "feedback": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "question": "The trivia question text",
+      "options": {
+        "A": "sample string",
+        "B": "sample string",
+        "C": "sample string",
+        "D": "sample string"
+      },
+      "correctAnswer": "The letter of the correct answer (A, B, C, or D)",
+      "category": "The trivia category",
+      "difficulty": "Difficulty level: Easy, Medium, or Hard",
+      "explanation": "Brief explanation of the correct answer",
+      "isCorrect": false,
+      "score": 0,
+      "streak": 0,
+      "feedback": "Personalized host feedback"
+    }
+  }
+}
